@@ -4,7 +4,7 @@
 This Power BI dashboard analyzes Swiggy restaurant data across major Indian cities to understand cost, ratings, delivery time, and restaurant types.
 
 ## Dashboard Preview
-![Swiggy Dashboard](dashboard.png)
+![Swiggy Dashboard](Dashboard.png)
 
 ## Tools Used
 - Power BI Desktop
